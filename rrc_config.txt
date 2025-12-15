@@ -1,0 +1,11 @@
+RRC Configuration File
+
+This list overrides the default checks in Main.java
+
+We are now enforcing containerization (Dockerfile) and standard Java structure.
+
+README.md
+LICENSE
+AUTHORS
+CHANGELOGS
+CONTRIBUTING.md
